@@ -473,6 +473,20 @@ section{position:relative}
   line-height:1.7;
   color:var(--ink-3);
   word-break:keep-all;
+  line-break:strict;
+}
+.folio__desc-line{display:block;margin-bottom:2px}
+.folio__desc-item{
+  position:relative;
+  display:block;
+  padding-left:12px;
+  word-break:keep-all;
+}
+.folio__desc-item::before{
+  content:"•";
+  position:absolute;
+  left:0;
+  top:0;
 }
 .folio__go{
   display:inline-flex;
@@ -1096,7 +1110,11 @@ section{position:relative}
       <a class="folio__card" href="https://www.instagram.com/soochaehwa.nail">
         <span class="folio__label">Instagram</span>
         <span class="folio__title">@soochaehwa.nail</span>
-        <span class="folio__desc" data-t="folio.ig.desc">1,008개의 아트 기록 — 시럽, 씬 프렌치, 자석젤, 웨딩</span>
+        <span class="folio__desc">
+          <span class="folio__desc-line" data-t="folio.ig.count">1,008개의 아트 기록</span>
+          <span class="folio__desc-item" data-t="folio.ig.art1">유니크, 뉘앙스, 커스텀, 심플 아트</span>
+          <span class="folio__desc-item" data-t="folio.ig.art2">시럽젤, 자석젤 많은 1인샵</span>
+        </span>
         <span class="folio__go" data-th="folio.go">보러 가기 <i>↗</i></span>
       </a>
       <a class="folio__card" href="https://m.place.naver.com/nailshop/1035796391/style">
