@@ -535,6 +535,11 @@ section{position:relative}
   scrollbar-width:none;
 }
 .tabs::-webkit-scrollbar{display:none}
+@media (max-width:520px){
+  .tabs{flex-wrap:wrap;overflow-x:visible;row-gap:2px}
+  .tab{font-size:12px;padding:10px 11px 11px}
+  .tab:first-child{padding-left:0}
+}
 .tab{
   position:relative;
   flex:0 0 auto;
