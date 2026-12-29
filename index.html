@@ -171,11 +171,11 @@
     color: var(--brown);
   }
   .hero-desc {
-    font-size: var(--t-md);
+    font-size: var(--t-xs);
     color: var(--brown-muted);
     margin-bottom: var(--s-2);
     word-break: keep-all;
-    line-height: 1.6;
+    line-height: 1.65;
   }
   .hero-loc-note {
     display: block;
@@ -183,6 +183,27 @@
     color: var(--brown-light);
     margin-top: var(--s-2);
     letter-spacing: 0.01em;
+  }
+  .pet-notice {
+    margin-top: var(--s-2);
+    padding: var(--s-2);
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    font-size: var(--t-xs);
+    line-height: 1.65;
+    color: var(--brown-muted);
+    word-break: keep-all;
+  }
+  .pet-notice strong {
+    display: block;
+    font-size: var(--t-sm);
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: var(--s-1);
+  }
+  .pet-notice p + p {
+    margin-top: var(--s-1);
   }
   .hero-photo {
     width: 100%;
@@ -992,7 +1013,7 @@
       </div>
 
       <div class="price-group">
-        <div class="price-group-title" data-i18n="pg.opt">옵션 · 커스텀 (1EA 기준)</div>
+        <div class="price-group-title" data-i18n="pg.opt">옵션 (1EA 기준)</div>
         <div class="price-row">
           <div><span class="price-name" data-i18n="p.color">컬러 추가</span></div>
           <span class="price-val" data-i18n="v.p5k">+5,000원</span>
@@ -1015,7 +1036,7 @@
         </div>
         <div class="price-row">
           <div>
-            <span class="price-name" data-i18n="p.custom">커스텀</span>
+            <span class="price-name" data-i18n="p.custom">아트</span>
             <span class="price-desc" data-i18n="p.custom.d">뉘앙스 · 유니크 · 수채화 · 커스텀 · 오마카세</span>
           </div>
           <span class="price-val" data-i18n="v.p6k_">+6,000원~</span>
@@ -1054,7 +1075,7 @@
         <div class="policy-title" data-i18n="pol.title">예약 전 꼭 확인해 주세요</div>
         <details open>
           <summary data-i18n="pol1.s">01 예약금 30,000원</summary>
-          <div class="policy-body" data-i18n="pol1.b">노쇼 방지와 원활한 예약을 위해 예약 시 약속금 30,000원을 받습니다. 약속금 안내 후 예약 대기 상태로 등록되시며, 우선 예약제로 운영 중인 샵으로 안내 후 약속금이 30분 동안 결제되지 않으면 자동 취소됩니다.</div>
+          <div class="policy-body" data-i18n-html="pol1.b">노쇼 방지와 원활한 예약을 위해 예약 시 약속금 30,000원을 받습니다. 약속금 안내 후 예약 대기 상태로 등록되시며, 우선 예약제로 운영 중인 샵으로 안내 후 약속금이 30분 동안 결제되지 않으면 자동 취소됩니다.<br><br>네이버 예약 : 별도의 상담 없이 원하시는 날짜, 시간, 관리 항목 선택하여 예약금 결제 + 자동 예약 확정으로 빠른 예약 가능합니다.</div>
         </details>
         <details>
           <summary data-i18n="pol2.s">02 취소 · 변경 · 노쇼</summary>
@@ -1159,6 +1180,13 @@
           </span>
         </div>
 
+        <div class="pet-notice">
+          <strong data-i18n="pet.t">🐶 반려견 동반 안내</strong>
+          <p data-i18n="pet.p1">샵에는 상주견 비숑 '나무'가 함께하고 있어, 낯선 환경에서 짖음이나 입질이 있는 친구는 안전을 위해 동반 이용에 제한이 있을 수 있습니다.</p>
+          <p data-i18n="pet.p2">쾌적한 환경을 위해 매너벨트 착용을 부탁드리며, 산책 직후에는 발과 생식기를 닦은 후 입장해 주세요.</p>
+          <p data-i18n="pet.p3">모두가 편안한 시간을 보낼 수 있도록 배려해 주셔서 감사합니다. 🤍</p>
+        </div>
+
         <div class="btn-grid">
           <a class="act-btn" href="https://map.naver.com/p/entry/place/1035796391" data-i18n="b.nmap">네이버지도</a>
           <a class="act-btn" href="https://map.kakao.com/link/map/%EC%88%98%EC%B1%84%ED%99%94%EB%84%A4%EC%9D%BC,35.1511797,129.1120512" data-i18n="b.kmap">카카오맵</a>
@@ -1246,13 +1274,13 @@
         "step3.t": "레이어링", "step3.d": "여러 재료를 한 겹씩 올려 깊이감을 완성합니다.",
         "chip1": "✓ 오버레이 기본 서비스", "chip2": "✓ 부식성 산 ZERO 프리미엄 베이스", "chip3": "✓ 독수리·스키점프 손톱 교정", "chip4": "✓ 랩핑 · 연장 리페어", "chip5": "✓ 시럽젤 · 자석젤 다수 보유", "chip6": "✓ 뉘앙스 · 유니크 네일 전문",
         "menu.h2": "메뉴 · 가격", "menu.note": "1인 원장 단일 정찰가",
-        "pg.basic": "기본 젤 · 케어", "pg.opt": "옵션 · 커스텀 (1EA 기준)", "pg.ext": "연장 · 교정 · 리페어",
+        "pg.basic": "기본 젤 · 케어", "pg.opt": "옵션 (1EA 기준)", "pg.ext": "연장 · 교정 · 리페어",
         "p.hand": "손 젤 기본", "p.hand.d": "원컬러 기준 · 드릴 케어 · 오버레이 기본 서비스",
         "p.foot": "발 젤 기본", "p.foot.d": "원컬러 기준 · 상시 페디 이벤트 50,000원",
         "p.builder": "빌더젤 추가", "p.builder.d": "마모·깨짐이 잦은 얇은 손톱 보강",
         "p.rm": "젤 제거 (젤 시술시)", "p.rm.d": "자샵 5,000원~ / 타샵 10,000원~",
         "p.color": "컬러 추가", "p.grad": "그라데이션 · 프렌치", "p.mag": "자석젤", "p.glit": "글리터 · 파우더", "p.ggrad": "글리터 · 파우더 그라데이션",
-        "p.custom": "커스텀", "p.custom.d": "뉘앙스 · 유니크 · 수채화 · 커스텀 · 오마카세",
+        "p.custom": "아트", "p.custom.d": "뉘앙스 · 유니크 · 수채화 · 커스텀 · 오마카세",
         "p.len": "길이 추가금 (1cm 이상)", "p.wrap": "랩핑",
         "p.ext": "젤 · 팁 · 아크릴젤 연장 (1EA)", "p.ext.d": "독수리·스키점프 손톱 교정 각 10,000원",
         "p.rep": "연장 리페어 (1EA)", "p.rep.d": "자샵 +2,000원 / 타샵 +5,000원",
@@ -1261,7 +1289,7 @@
         "v.wrap": "+5,000~8,000원", "v.p2k_": "+2,000원~",
         "price.note": "모든 메뉴는 1인 원장 직접 시술 기준이며 예약금은 30,000원입니다. 10지 연장 or 손, 발 동시 예약 건은 예약금 추가 발생하십니다.",
         "pol.title": "예약 전 꼭 확인해 주세요",
-        "pol1.s": "01 예약금 30,000원", "pol1.b": "노쇼 방지와 원활한 예약을 위해 예약 시 약속금 30,000원을 받습니다. 약속금 안내 후 예약 대기 상태로 등록되시며, 우선 예약제로 운영 중인 샵으로 안내 후 약속금이 30분 동안 결제되지 않으면 자동 취소됩니다.",
+        "pol1.s": "01 예약금 30,000원", "pol1.b": "노쇼 방지와 원활한 예약을 위해 예약 시 약속금 30,000원을 받습니다. 약속금 안내 후 예약 대기 상태로 등록되시며, 우선 예약제로 운영 중인 샵으로 안내 후 약속금이 30분 동안 결제되지 않으면 자동 취소됩니다.<br><br>네이버 예약 : 별도의 상담 없이 원하시는 날짜, 시간, 관리 항목 선택하여 예약금 결제 + 자동 예약 확정으로 빠른 예약 가능합니다.",
         "pol2.s": "02 취소 · 변경 · 노쇼", "pol2.b": "날짜·시술 변경은 4일 전까지 가능합니다. 이후 환불은 3일 전 90% · 2일 전 50% · 1일 전 20%이며, 당일 취소나 10분 초과 시 예약금 환불 없이 시술이 어렵습니다.",
         "pol3.s": "03 야간 시술 (21:00 – 10:00)", "pol3.b": "정상 운영시간 외 21:00 – 10:00에도 시술합니다. 추가 비용 +10,000~20,000원이며 당일 예약은 불가하므로 최소 하루 전 문의해 주세요.",
         "pol4.s": "04 문제성 손발톱 안내", "pol4.b": "무좀 등 문제성 손발톱은 예약이 불가합니다. 당일 발견된 경우에도 시술이 어려우며 예약금은 환불되지 않습니다.",
@@ -1274,6 +1302,10 @@
         "l.hours": "영업시간", "l.hours.v": "매일 11:00 – 20:00 (마지막 예약 20:00)", "l.hours.s": "야간 시술 21:00 – 10:00 별도 문의",
         "l.closed": "휴무일", "l.closed.v": "매주 화요일 정기휴무", "l.closed.s": "2027년 1월 1일(금) 신정 휴무",
         "l.park": "주차 · 편의", "l.park.v": "매장 앞 주차 불가 (산호주차장 30분 1,500원, 도보 1분)", "l.park.s": "반려동물 동반 가능(상주견 ‘나무’) · 무선 인터넷 · 제로페이/지역화폐",
+        "pet.t": "🐶 반려견 동반 안내",
+        "pet.p1": "샵에는 상주견 비숑 '나무'가 함께하고 있어, 낯선 환경에서 짖음이나 입질이 있는 친구는 안전을 위해 동반 이용에 제한이 있을 수 있습니다.",
+        "pet.p2": "쾌적한 환경을 위해 매너벨트 착용을 부탁드리며, 산책 직후에는 발과 생식기를 닦은 후 입장해 주세요.",
+        "pet.p3": "모두가 편안한 시간을 보낼 수 있도록 배려해 주셔서 감사합니다. 🤍",
         "b.nmap": "네이버지도", "b.kmap": "카카오맵", "b.gmap": "Google Maps", "b.nbook": "네이버 예약", "b.kakao": "카톡 예약",
         "intl.txt": "해외 · 외국인 고객은 WhatsApp 문의 가능",
         "cta.h3": "디자인 · 가격 · 예약이 궁금하신가요?", "cta.p": "네이버 톡톡으로 사진 한 장만 보내주셔도 상담과 견적 안내를 편하게 도와드려요.",
@@ -1306,13 +1338,13 @@
         "step3.t": "Layering", "step3.d": "Fine layers build unique watercolor-like depth.",
         "chip1": "✓ Overlay Included", "chip2": "✓ Acid-Free Premium Base", "chip3": "✓ Nail Shape Correction", "chip4": "✓ Wrapping & Repair", "chip5": "✓ Wide Syrup & Magnet Gel Lineup", "chip6": "✓ Nuance & Unique Nail Specialist",
         "menu.h2": "Menu & Price", "menu.note": "Single Flat Rate",
-        "pg.basic": "Basic Gel & Care", "pg.opt": "Options · Custom (per nail)", "pg.ext": "Extension · Correction · Repair",
+        "pg.basic": "Basic Gel & Care", "pg.opt": "Options (per nail)", "pg.ext": "Extension · Correction · Repair",
         "p.hand": "Hand Gel Basic", "p.hand.d": "One-color · drill care · overlay included",
         "p.foot": "Foot Gel Basic", "p.foot.d": "One-color · ongoing pedi promo 50,000 KRW",
         "p.builder": "Builder Gel Add-on", "p.builder.d": "Extra reinforcement for thin/fragile nails",
         "p.rm": "Gel Removal (with gel)", "p.rm.d": "Own shop 5,000 KRW~ / Other 10,000 KRW~",
         "p.color": "Extra Color", "p.grad": "Gradation · French", "p.mag": "Magnet Gel", "p.glit": "Glitter · Powder", "p.ggrad": "Glitter · Powder Gradation",
-        "p.custom": "Custom Art", "p.custom.d": "Nuance · Unique · Watercolor · Custom · Omakase",
+        "p.custom": "Art", "p.custom.d": "Nuance · Unique · Watercolor · Custom · Omakase",
         "p.len": "Length Surcharge (1cm+)", "p.wrap": "Wrapping",
         "p.ext": "Gel · Tip · Acrygel Ext. (1EA)", "p.ext.d": "Hooked / ski-jump correction 10,000 KRW ea",
         "p.rep": "Extension Repair (1EA)", "p.rep.d": "Own +2,000 KRW / Other +5,000 KRW",
@@ -1321,7 +1353,7 @@
         "v.wrap": "+₩5,000~8,000", "v.p2k_": "+₩2,000~",
         "price.note": "All services are performed 1:1 by the owner with a 30,000 KRW deposit. Additional deposit applies for full-set (10-nail) extensions or combined hand & foot bookings.",
         "pol.title": "Before You Book",
-        "pol1.s": "01 Deposit 30,000 KRW", "pol1.b": "To prevent no-shows and ensure smooth scheduling, a 30,000 KRW deposit is required. Your slot is held as pending after deposit instructions; if unpaid within 30 minutes, it is automatically canceled.",
+        "pol1.s": "01 Deposit 30,000 KRW", "pol1.b": "To prevent no-shows and ensure smooth scheduling, a 30,000 KRW deposit is required. Your slot is held as pending after deposit instructions; if unpaid within 30 minutes, it is automatically canceled.<br><br>Naver Booking: Select your preferred date, time, and service without separate consultation—pay the deposit for instant automatic confirmation.",
         "pol2.s": "02 Changes · Cancellations", "pol2.b": "Date/service changes are allowed up to 4 days prior. Refunds: 90% (3d), 50% (2d), 20% (1d). No refund for same-day cancel or 10+ min late.",
         "pol3.s": "03 Night Appointments (9PM–10AM)", "pol3.b": "After-hours appointments are available (+10,000–20,000 KRW). Same-day booking is not available—please ask at least 1 day ahead.",
         "pol4.s": "04 Nail Health Policy", "pol4.b": "Problem nails (e.g. fungal infection) cannot be serviced. If found on the day, the deposit is non-refundable.",
@@ -1334,6 +1366,10 @@
         "l.hours": "Hours", "l.hours.v": "Daily 11:00 – 20:00 (Last booking 20:00)", "l.hours.s": "Night care 21:00 – 10:00 by inquiry",
         "l.closed": "Closed", "l.closed.v": "Every Tuesday", "l.closed.s": "Closed Jan 1, 2027 (New Year's Day)",
         "l.park": "Parking", "l.park.v": "No front parking (Sanho Parking ₩1,500/30m, 1 min walk)", "l.park.s": "Pet-friendly (shop dog 'Namu') · Wi-Fi · ZeroPay",
+        "pet.t": "🐶 Pet Visit Guidelines",
+        "pet.p1": "Our resident Bichon Frise, 'Namu', stays in the salon. For safety, dogs that bark or snap in unfamiliar environments may have limited entry.",
+        "pet.p2": "Please have your dog wear a belly band/diaper for comfort, and wipe their paws and private area if arriving right after a walk.",
+        "pet.p3": "Thank you for helping everyone enjoy a calm, pleasant visit. 🤍",
         "b.nmap": "Naver Map", "b.kmap": "Kakao Map", "b.gmap": "Google Maps", "b.nbook": "Naver Booking", "b.kakao": "KakaoTalk",
         "intl.txt": "International guests can message us on WhatsApp",
         "cta.h3": "Questions about design or pricing?", "cta.p": "Send us a photo via Naver TalkTalk for quick consultation and a quote.",
@@ -1366,13 +1402,13 @@
         "step3.t": "レイヤリング", "step3.d": "層を重ねて水彩画のような奥行きを演出します。",
         "chip1": "✓ オーバーレイ標準サービス", "chip2": "✓ 酸 ZERO プレミアムベース", "chip3": "✓ 反り爪・下り爪補正", "chip4": "✓ ラッピング・長さ出しリペア", "chip5": "✓ シロップ・マグネットジェル豊富", "chip6": "✓ ニュアンス・ユニークネイル専門",
         "menu.h2": "メニュー・料金", "menu.note": "オーナー1人 統一料金",
-        "pg.basic": "基本ジェル・ケア", "pg.opt": "オプション・カスタム (1本基準)", "pg.ext": "長さ出し・補正・リペア",
+        "pg.basic": "基本ジェル・ケア", "pg.opt": "オプション (1本基準)", "pg.ext": "長さ出し・補正・リペア",
         "p.hand": "ハンドジェル基本", "p.hand.d": "ワンカラー基準・ドリルケア・オーバーレイ無料",
         "p.foot": "フットジェル基本", "p.foot.d": "ワンカラー基準・常時ペディ割 50,000ウォン",
         "p.builder": "ビルダージェル追加", "p.builder.d": "薄い爪・欠けやすい爪の補強",
         "p.rm": "ジェルオフ (付替時)", "p.rm.d": "自店 5,000ウォン~ / 他店 10,000ウォン~",
         "p.color": "カラー追加", "p.grad": "グラデーション・フレンチ", "p.mag": "マグネットジェル", "p.glit": "グリッター・パウダー", "p.ggrad": "グリッター・パウダー グラデ",
-        "p.custom": "カスタム", "p.custom.d": "ニュアンス・ユニーク・水彩・カスタム・おまかせ",
+        "p.custom": "アート", "p.custom.d": "ニュアンス・ユニーク・水彩・カスタム・おまかせ",
         "p.len": "長さ追加料金 (1cm以上)", "p.wrap": "ラッピング",
         "p.ext": "ジェル・チップ・アクリル長さ出し (1本)", "p.ext.d": "下り爪・反り爪補正 各10,000ウォン",
         "p.rep": "長さ出しリペア (1本)", "p.rep.d": "自店 +2,000ウォン / 他店 +5,000ウォン",
@@ -1381,7 +1417,7 @@
         "v.wrap": "+5,000~8,000₩", "v.p2k_": "+2,000₩~",
         "price.note": "全メニュー1人オーナー施術、予約金は30,000ウォンです。10本長さ出し、またはハンド＆フット同時予約の場合は追加予約金が発生します。",
         "pol.title": "ご予約前の確認事項",
-        "pol1.s": "01 予約金 30,000ウォン", "pol1.b": "無断キャンセル防止のため予約時に約束金30,000ウォンを頂戴しております。ご案内後は予約待機となり、30分以内にお支払いが確認できない場合は自動キャンセルとなります。",
+        "pol1.s": "01 予約金 30,000ウォン", "pol1.b": "無断キャンセル防止のため予約時に約束金30,000ウォンを頂戴しております。ご案内後は予約待機となり、30分以内にお支払いが確認できない場合は自動キャンセルとなります。<br><br>ネイバー予約：事前相談なしでご希望の日時・メニューを選び、予約金決済で即時確定できます。",
         "pol2.s": "02 キャンセル・変更", "pol2.b": "日時・メニュー変更は4日前まで可能です。返金は3日前90%・2日前50%・1日前20%。当日・10分以上の遅刻は返金不可となります。",
         "pol3.s": "03 夜間施術 (21:00–10:00)", "pol3.b": "営業時間外も施術可能です（+10,000〜20,000ウォン）。当日予約不可のため前日までにご連絡ください。",
         "pol4.s": "04 トラブルネイルについて", "pol4.b": "水虫などのトラブルネイルは施術不可となります。当日判明した場合も予約金はご返金いたしかねます。",
@@ -1394,6 +1430,10 @@
         "l.hours": "営業時間", "l.hours.v": "毎日 11:00 – 20:00 (最終予約 20:00)", "l.hours.s": "夜間施術 21:00 – 10:00 要相談",
         "l.closed": "定休日", "l.closed.v": "毎週火曜日", "l.closed.s": "2027年1月1日(金) 休業",
         "l.park": "駐車場・設備", "l.park.v": "店舗前駐車不可 (サンホ駐車場 30分1,500₩・徒歩1分)", "l.park.s": "ペット同伴可(看板犬ナム) · Wi-Fi · ZeroPay",
+        "pet.t": "🐶 ペット同伴のご案内",
+        "pet.p1": "サロンには看板犬のビション「ナム」がおります。不慣れな環境で吠えや噛み癖があるワンちゃんは安全のため同伴をご遠慮いただく場合があります。",
+        "pet.p2": "快適な空間のためマナーベルトの着用をお願いし、お散歩直後は足やお腹まわりを拭いてからお入りください。",
+        "pet.p3": "皆様が気持ちよくお過ごしいただけるようご配慮ありがとうございます。🤍",
         "b.nmap": "Naver Map", "b.kmap": "Kakao Map", "b.gmap": "Google Maps", "b.nbook": "Naver予約", "b.kakao": "カカオ予約",
         "intl.txt": "海外のお客様はWhatsAppでもお問い合わせ可",
         "cta.h3": "デザイン・料金のご相談はこちら", "cta.p": "ネイバートークに写真を1枚送るだけで、お気軽にご相談いただけます。",
@@ -1426,13 +1466,13 @@
         "step3.t": "叠涂晕染", "step3.d": "逐层叠加材料，打造如水彩般通透的层次感。",
         "chip1": "✓ 免费含建构包裹(Overlay)", "chip2": "✓ 零酸高端底胶", "chip3": "✓ 鹰钩甲/上翘甲矫正", "chip4": "✓ 裂甲加固·延长修补", "chip5": "✓ 丰富透色胶·猫眼胶", "chip6": "✓ 晕染·个性美甲专门",
         "menu.h2": "菜单 · 价目表", "menu.note": "院长1人统一价",
-        "pg.basic": "基础光疗 · 护理", "pg.opt": "加购 · 定制 (按单指计)", "pg.ext": "延长 · 矫正 · 修补",
+        "pg.basic": "基础光疗 · 护理", "pg.opt": "选项 (按单指计)", "pg.ext": "延长 · 矫正 · 修补",
         "p.hand": "手部基础光疗", "p.hand.d": "单色基准 · 机器前置护理 · 含基础包裹",
         "p.foot": "足部基础光疗", "p.foot.d": "单色基准 · 常态足部活动价50,000韩元",
         "p.builder": "加厚建构胶", "p.builder.d": "适合易磨损、偏薄指甲加固",
         "p.rm": "卸胶 (做胶时)", "p.rm.d": "本店 5,000韩元~ / 外店 10,000韩元~",
         "p.color": "加色", "p.grad": "渐变 · 法式", "p.mag": "猫眼胶", "p.glit": "亮片 · 魔镜粉", "p.ggrad": "亮片 · 魔镜粉渐变",
-        "p.custom": "定制款式", "p.custom.d": "晕染 · 个性 · 水彩 · 定制 · 主理人自由发挥",
+        "p.custom": "款式美甲", "p.custom.d": "晕染 · 个性 · 水彩 · 定制 · 主理人自由发挥",
         "p.len": "超长加价 (1cm以上)", "p.wrap": "裂甲加固",
         "p.ext": "光疗·甲片·水晶延长 (1指)", "p.ext.d": "鹰钩甲/上翘甲矫正 各10,000韩元",
         "p.rep": "延长修补 (1指)", "p.rep.d": "本店 +2,000韩元 / 外店 +5,000韩元",
@@ -1441,7 +1481,7 @@
         "v.wrap": "+5,000~8,000₩", "v.p2k_": "+2,000₩~",
         "price.note": "全部项目由院长1人亲自操作，预约金为30,000韩元。10指延长或手足同时预约需额外支付预约金。",
         "pol.title": "预约前须知",
-        "pol1.s": "01 预约金 30,000韩元", "pol1.b": "为避免爽约并保障预约秩序，预约时需支付30,000韩元约定金。发送约定金说明后进入待确认状态，30分钟内未付款将自动取消。",
+        "pol1.s": "01 预约金 30,000韩元", "pol1.b": "为避免爽约并保障预约秩序，预约时需支付30,000韩元约定金。发送约定金说明后进入待确认状态，30分钟内未付款将自动取消。<br><br>Naver预约：无需另行咨询，直接选择期望日期、时间及项目支付定金即可自动确认预约。",
         "pol2.s": "02 改期 · 取消 · 迟到", "pol2.b": "改期或调整项目请至少提前4天。退款标准：提前3天90%·2天50%·1天20%。当天取消或迟到超10分钟定金不退。",
         "pol3.s": "03 夜间服务 (21:00–10:00)", "pol3.b": "非营业时间亦可预约（+10,000~20,000韩元），不接当天预约，请至少提前1天咨询。",
         "pol4.s": "04 问题甲说明", "pol4.b": "灰指甲等问题性手足甲无法接待。如到店当天发现，定金不予退还。",
@@ -1454,6 +1494,10 @@
         "l.hours": "营业时间", "l.hours.v": "每日 11:00 – 20:00 (最晚预约 20:00)", "l.hours.s": "夜间时段 21:00 – 10:00 另行咨询",
         "l.closed": "休息日", "l.closed.v": "每周二固定休息", "l.closed.s": "2027年1月1日(周五) 元旦休息",
         "l.park": "停车 · 设施", "l.park.v": "门前不可停车 (山湖停车场 30分钟1,500₩，步行1分钟)", "l.park.s": "可携宠物(店犬Namu) · Wi-Fi · ZeroPay",
+        "pet.t": "🐶 携宠到店须知",
+        "pet.p1": "店内有常驻比熊“Namu”。为保障安全，若狗狗在陌生环境中容易吠叫或咬人，可能会限制同行。",
+        "pet.p2": "为了舒适的环境，请为狗狗佩戴礼貌带；刚散步完请先擦净脚部和卫生部位再进店。",
+        "pet.p3": "感谢您的体谅与配合，祝大家度过愉快的时光。🤍",
         "b.nmap": "Naver地图", "b.kmap": "Kakao地图", "b.gmap": "Google Maps", "b.nbook": "Naver预约", "b.kakao": "Kakao预约",
         "intl.txt": "海外顾客也可通过 WhatsApp 咨询",
         "cta.h3": "想咨询款式、报价或预约吗？", "cta.p": "通过 Naver TalkTalk 发送一张照片，即可快速获取咨询与报价。",
